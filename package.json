@@ -1,7 +1,7 @@
 {
-  "name": "sprout-",
+  "name": "sprout-verification",
   "version": "1.0.0",
-  "description": "Discord HF verification bot",
+  "description": "Sprout's HF Verification Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
