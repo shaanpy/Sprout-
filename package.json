@@ -1,7 +1,7 @@
 {
-  "name": "sprout-verification",
+  "name": "rudie!",
   "version": "1.0.0",
-  "description": "Sprout's HF Verification Bot",
+  "description": "rudie's HF Verification Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
