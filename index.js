@@ -22,7 +22,7 @@ const GUILD_ID = '1576798565626286152';
 const REVIEW_CHANNEL_ID = '1576835830230556825';
 
 const STAFF_ROLE = '꒰ა 🎅 ・𝐒𝐭𝐚𝐟𝐟・໒꒱'
-const APPROVED_ROLE = '꒰ა 🎄・𝐀𝐩𝐩𝐫𝐨𝐯𝐞𝐝 𝐇𝐅・໒꒱';
+const APPROVED_ROLE = '꒰ა 🎄 ・𝐀𝐩𝐩𝐫𝐨𝐯𝐞𝐝 𝐇𝐅・໒꒱';
 
 const commands = [
   new SlashCommandBuilder()
